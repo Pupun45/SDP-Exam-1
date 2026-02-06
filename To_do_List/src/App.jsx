@@ -158,7 +158,7 @@ const App = () => {  const [tasks, setTasks] = useState(() => {
 
   return (
     <div className="app">
-      <h1>Kanban-lite</h1>
+      <h1>To Do List </h1>
       <div className="board">
         {columns.map(column => (
           <Column
