@@ -18,6 +18,7 @@ h1 {
   text-align: center;
   color: white;
   margin-bottom: 30px;
+  font-size: clamp(1.4rem, 5vw, 2rem);
 }
 
 .board {
@@ -110,8 +111,66 @@ form input {
 }
 
 p {
-  color:white;
+  color: white;
   text-align: center;
   padding: 40px 20px;
   font-style: italic;
+}
+
+/* ── Mobile Responsive ── */
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  .board {
+    flex-direction: column;
+    overflow-x: unset;
+    gap: 16px;
+  }
+
+  .column {
+    min-width: unset;
+    width: 100%;
+    padding: 14px;
+  }
+
+  .tasks {
+    min-height: 100px;
+  }
+
+  .task {
+    padding: 12px;
+  }
+
+  .task-buttons button {
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 8px;
+  }
+
+  .column {
+    padding: 10px;
+  }
+
+  .task-buttons {
+    display: flex;
+    gap: 8px;
+  }
+
+  .task-buttons button {
+    flex: 1;
+    margin-right: 0;
+    padding: 8px 0;
+    font-size: 13px;
+  }
 }
